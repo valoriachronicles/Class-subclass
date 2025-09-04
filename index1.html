@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classes and Subclasses</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #0e0e0e;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }header.hero-section {
+  background: url('knight.jpg') no-repeat center center/cover;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+header.hero-section h1 {
+  font-size: 3.5rem;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.class-card {
+  background: rgba(20,20,20,0.9);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.class-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.class-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #ffd700;
+}
+
+.class-card h4 {
+  margin-top: 10px;
+  margin-bottom: 6px;
+  color: #87cefa;
+}
+
+.class-card ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.class-card li {
+  margin-bottom: 6px;
+}
+
+  </style>
+</head>
+<body>  <header class="hero-section">
+    <h1>Classes and Subclasses</h1>
+  </header>  <section>
+    <div class="grid"><!-- CLASS CARDS 1-30 -->
+  <div class="class-card"><img src="class1.jpg"><h3>Warrior</h3><p>Petarung garis depan yang mengandalkan kekuatan fisik dan ketahanan luar biasa.</p><h4>Subclasses:</h4><ul><li>Berserker – Mengamuk dengan kekuatan brutal.</li><li>Knight – Pelindung dengan perisai dan disiplin.</li><li>Warlord – Pemimpin pasukan di medan perang.</li></ul></div>
+
+  <div class="class-card"><img src="class2.jpg"><h3>Mage</h3><p>Pengendali sihir yang memanfaatkan elemen untuk menyerang atau melindungi.</p><h4>Subclasses:</h4><ul><li>Elementalist – Menguasai api, air, tanah, udara.</li><li>Necromancer – Pemanggil arwah dan mayat hidup.</li><li>Illusionist – Memanipulasi kenyataan dan pikiran.</li></ul></div>
+
+  <div class="class-card"><img src="class3.jpg"><h3>Rogue</h3><p>Ahli penyelinapan, serangan cepat, dan racun mematikan.</p><h4>Subclasses:</h4><ul><li>Assassin – Membunuh dalam senyap.</li><li>Shadowdancer – Menghilang dalam kegelapan.</li><li>Trickster – Menggunakan tipu daya dan jebakan.</li></ul></div>
+
+  <div class="class-card"><img src="class4.jpg"><h3>Ranger</h3><p>Pemanah tangguh yang bersatu dengan alam liar.</p><h4>Subclasses:</h4><ul><li>Beastmaster – Bertarung bersama hewan sahabat.</li><li>Sharpshooter – Pemanah jarak jauh akurat.</li><li>Warden – Penjaga hutan dan penjaga alam.</li></ul></div>
+
+  <div class="class-card"><img src="class5.jpg"><h3>Cleric</h3><p>Pengabdi dewa yang menyembuhkan luka dan mengusir kegelapan.</p><h4>Subclasses:</h4><ul><li>Priest – Penyembuh utama dan pelindung.</li><li>Inquisitor – Pemburu bidat dengan iman keras.</li><li>Oracle – Peramal yang melihat masa depan.</li></ul></div>
+
+  <div class="class-card"><img src="class6.jpg"><h3>Paladin</h3><p>Ksatria suci yang menegakkan keadilan dan cahaya.</p><h4>Subclasses:</h4><ul><li>Crusader – Penyerang suci dengan pedang besar.</li><li>Templar – Pelindung iman dengan perisai suci.</li><li>Justicar – Hakim yang menghukum musuh gelap.</li></ul></div>
+
+  <div class="class-card"><img src="class7.jpg"><h3>Monk</h3><p>Petarung disiplin yang menggunakan seni bela diri dan ki.</p><h4>Subclasses:</h4><ul><li>Sensei – Master pukulan dan pertahanan.</li><li>Ascetic – Mencapai kekuatan spiritual lewat meditasi.</li><li>Drunken Fist – Mengacaukan lawan dengan gaya mabuk.</li></ul></div>
+
+  <div class="class-card"><img src="class8.jpg"><h3>Bard</h3><p>Penghibur dan penutur kisah yang menginspirasi sekutu dengan musik.</p><h4>Subclasses:</h4><ul><li>Minstrel – Penyanyi penguat moral.</li><li>Skald – Penyair prajurit yang berapi-api.</li><li>Virtuoso – Ahli musik yang memanipulasi emosi.</li></ul></div>
+
+  <div class="class-card"><img src="class9.jpg"><h3>Druid</h3><p>Penjaga alam yang bisa berubah bentuk dan mengendalikan elemen hidup.</p><h4>Subclasses:</h4><ul><li>Shapeshifter – Mengubah bentuk menjadi hewan buas.</li><li>Circle of Life – Mengendalikan pertumbuhan tanaman.</li><li>Stormcaller – Pemanggil badai dan petir.</li></ul></div>
+
+  <div class="class-card"><img src="class10.jpg"><h3>Sorcerer</h3><p>Pemilik bakat sihir bawaan dari garis keturunan magis.</p><h4>Subclasses:</h4><ul><li>Dragonblood – Memiliki kekuatan naga dalam darah.</li><li>Wild Mage – Sihir kacau yang sulit dikendalikan.</li><li>Arcane Herald – Penyampai kekuatan kuno.</li></ul></div>
+
+  <div class="class-card"><img src="class11.jpg"><h3>Warlock</h3><p>Pengguna sihir terlarang melalui perjanjian dengan entitas asing.</p><h4>Subclasses:</h4><ul><li>Shadowbinder – Pengendali kegelapan.</li><li>Demoncaller – Pemanggil iblis.</li><li>Hexblade – Penyihir pedang terkutuk.</li></ul></div>
+
+  <div class="class-card"><img src="class12.jpg"><h3>Alchemist</h3><p>Ahli ramuan dan transmutasi zat untuk pertempuran dan penyembuhan.</p><h4>Subclasses:</h4><ul><li>Potion Master – Penyedia ramuan.</li><li>Bombardier – Peledak dengan bom alkimia.</li><li>Transmuter – Mengubah materi menjadi bentuk lain.</li></ul></div>
+
+  <div class="class-card"><img src="class13.jpg"><h3>Hunter</h3><p>Pemburu handal yang melacak musuh dan mematikan targetnya.</p><h4>Subclasses:</h4><ul><li>Tracker – Ahli jejak.</li><li>Beast Slayer – Pemburu monster.</li><li>Marksman – Penembak tepat.</li></ul></div>
+
+  <div class="class-card"><img src="class14.jpg"><h3>Samurai</h3><p>Prajurit disiplin dari timur dengan kehormatan tinggi.</p><h4>Subclasses:</h4><ul><li>Ronin – Samurai tanpa tuan.</li><li>Kensei – Master pedang.</li><li>Sohei – Biksu pejuang.</li></ul></div>
+
+  <div class="class-card"><img src="class15.jpg"><h3>Ninja</h3><p>Ahli penyamaran, sabotase, dan serangan mendadak.</p><h4>Subclasses:</h4><ul><li>Shinobi – Pengintai cepat.</li><li>Kunoichi – Ninja wanita lihai.</li><li>Silent Blade – Pembunuh sunyi.</li></ul></div>
+
+  <div class="class-card"><img src="class16.jpg"><h3>Pirate</h3><p>Pelayar liar yang menguasai laut dan pedang.</p><h4>Subclasses:</h4><ul><li>Buccaneer – Penjarah kapal.</li><li>Privateer – Bajak laut resmi kerajaan.</li><li>Swashbuckler – Pendekar akrobatik.</li></ul></div>
+
+  <div class="class-card"><img src="class17.jpg"><h3>Gunslinger</h3><p>Ahli senjata api dengan refleks cepat.</p><h4>Subclasses:</h4><ul><li>Sharpshooter – Penembak jitu.</li><li>Duelist – Ahli duel satu lawan satu.</li><li>Outlaw – Bandit cepat tembak.</li></ul></div>
+
+  <div class="class-card"><img src="class18.jpg"><h3>Engineer</h3><p>Pengrajin teknologi perang seperti perangkap dan mesin.</p><h4>Subclasses:</h4><ul><li>Tinkerer – Penemu perangkat kecil.</li><li>Machinist – Pengendali mesin besar.</li><li>Artillerist – Spesialis senjata berat.</li></ul></div>
+
+  <div class="class-card"><img src="class19.jpg"><h3>Shaman</h3><p>Pemanggil roh leluhur dan penjaga spiritual.</p><h4>Subclasses:</h4><ul><li>Spirit Walker – Pengembara alam roh.</li><li>Totemist – Pengguna totem suci.</li><li>Bonecaster – Pemanggil roh tulang.</li></ul></div>
+
+  <div class="class-card"><img src="class20.jpg"><h3>Priestess</h3><p>Pelayan suci yang menjaga keseimbangan kosmik.</p><h4>Subclasses:</h4><ul><li>Moonseer – Peramal bulan.</li><li>Sunhand – Pembawa cahaya.</li><li>Starcaller – Pemanggil energi bintang.</li></ul></div>
+
+  <div class="class-card"><img src="class21.jpg"><h3>Berserker</h3><p>Prajurit liar yang meningkatkan kekuatan lewat amukan.</p><h4>Subclasses:</h4><ul><li>Fury – Kemarahan murni.</li><li>Totem Rage – Didukung kekuatan totem.</li><li>Blooddrinker – Memperkuat diri dengan darah musuh.</li></ul></div>
+
+  <div class="class-card"><img src="class22.jpg"><h3>Templar</h3><p>Prajurit cahaya yang menjaga iman dan hukum.</p><h4>Subclasses:</h4><ul><li>Guardian – Pelindung suci.</li><li>Avenger – Pembalas dendam suci.</li><li>Lightbringer – Membawa cahaya.</li></ul></div>
+
+  <div class="class-card"><img src="class23.jpg"><h3>Occultist</h3><p>Penggali ilmu gelap dan rahasia kuno.</p><h4>Subclasses:</h4><ul><li>Seer – Melihat yang tersembunyi.</li><li>Binder – Mengikat roh.</li><li>Cultist – Pengabdi kekuatan asing.</li></ul></div>
+
+  <div class="class-card"><img src="class24.jpg"><h3>Summoner</h3><p>Pemanggil makhluk magis dari dimensi lain.</p><h4>Subclasses:</h4><ul><li>Elemental Caller – Memanggil elemental.</li><li>Beast Caller – Memanggil hewan buas.</li><li>Spirit Caller – Memanggil roh gaib.</li></ul></div>
+
+  <div class="class-card"><img src="class25.jpg"><h3>Illusionist</h3><p>Pemutarbalik kenyataan untuk menipu musuh.</p><h4>Subclasses:</h4><ul><li>Mindbender – Mengendalikan pikiran.</li><li>Phantasmist – Membuat ilusi nyata.</li><li>Dreamweaver – Manipulator mimpi.</li></ul></div>
+
+  <div class="class-card"><img src="class26.jpg"><h3>Beastmaster</h3><p>Pengendali hewan buas dan roh hewan.</p><h4>Subclasses:</h4><ul><li>Lionheart – Pengendali singa.</li><li>Falconer – Pemelihara elang.</li><li>Wolfcaller – Bersatu dengan serigala.</li></ul></div>
+
+  <div class="class-card"><img src="class27.jpg"><h3>Necromancer</h3><p>Pemanggil mayat hidup dan penguasa kematian.</p><h4>Subclasses:</h4><ul><li>Bone Lord – Penguasa tulang.</li><li>Soul Reaper – Pemanen jiwa.</li><li>Plaguebearer – Penyebar wabah.</li></ul></div>
+
+  <div class="class-card"><img src="class28.jpg"><h3>Elementalist</h3><p>Pengendali kekuatan dasar alam semesta.</p><h4>Subclasses:</h4><ul><li>Pyromancer – Api.</li><li>Hydromancer – Air.</li><li>Geomancer – Bumi.</li><li>Aeromancer – Udara.</li></ul></div>
+
+  <div class="class-card"><img src="class29.jpg"><h3>Archmage</h3><p>Penyihir agung dengan penguasaan penuh atas sihir.</p><h4>Subclasses:</h4><ul><li>Time Weaver – Mengendalikan waktu.</li><li>Runemaster – Ahli rune kuno.</li><li>Spellbinder – Pengikat sihir.</li></ul></div>
+
+  <div class="class-card"><img src="class30.jpg"><h3>Champion</h3><p>Pahlawan besar yang diakui seluruh kerajaan.</p><h4>Subclasses:</h4><ul><li>Gladiator – Juara arena.</li><li>Paragon – Teladan umat.</li><li>Warlord – Pemimpin perang.</li></ul></div>
+
+</div>
+
+  </section></body>
+</html>
